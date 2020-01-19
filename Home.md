@@ -11,9 +11,9 @@
 # 发展历程
 
 * 2015.04 - 在美国南加州Irvan组织射频和通信系统研发团队
-* 2015.07 - 公司在台湾注册成立 NetlinkC
-* 2016.12 - 公司注册成立 Opulinks,并在上海建立分公司
-* 2017.08 - 公司在深圳注册成立Opulinks深圳分公司
+* 2015.07 - 在台湾注册成立 NetlinkC
+* 2016.12 - 注册成立 Opulinks,并在上海建立分公司
+* 2017.08 - 在深圳注册成立Opulinks深圳分公司
 
 # 主要产品
 ![avatar](https://github.com/dongliu72/test_wiki/blob/master/OPL1000_picture.png)
